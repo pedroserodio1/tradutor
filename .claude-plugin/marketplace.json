@@ -1,0 +1,11 @@
+{
+  "name": "tradutor",
+  "owner": { "name": "pedroserodio1" },
+  "plugins": [
+    {
+      "name": "tradutor",
+      "source": "./",
+      "description": "Traduz e adapta jogos, legendas e outros conteúdos, investigando formatos desconhecidos."
+    }
+  ]
+}

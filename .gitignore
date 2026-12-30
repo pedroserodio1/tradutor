@@ -1,0 +1,20 @@
+# Só neste PC: receitas de cada jogo e arquivos dos jogos nunca sobem
+/receitas-locais/
+/trabalho/
+
+# Segredos e arquivos de jogos, por garantia
+*.env
+*.key
+*.rom
+*.iso
+*.bin
+*.rpa
+*.sfc
+*.smc
+*.nds
+*.apk
+*.exe
+*.dll
+
+__pycache__/
+*.pyc
