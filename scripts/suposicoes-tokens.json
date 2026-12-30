@@ -1,0 +1,21 @@
+{
+  "data": "2026-12-30",
+  "aviso": "Valores aproximados, para dar ordem de grandeza. Ajuste depois de medir um trecho real.",
+  "letras_por_token": { "en": 4.0, "pt": 3.3, "es": 3.3, "fr": 3.3, "de": 3.3, "it": 3.3, "ja": 1.0, "zh": 1.0, "ko": 1.3, "outro": 3.0 },
+  "letras_da_traducao_por_letra_do_original": {
+    "en": { "pt": [1.1, 1.3], "es": [1.1, 1.3], "fr": [1.1, 1.3], "de": [1.1, 1.35], "it": [1.05, 1.25], "ja": [0.45, 0.7], "zh": [0.3, 0.55] },
+    "ja": { "pt": [2.0, 3.0], "en": [1.8, 2.7] },
+    "zh": { "pt": [2.5, 3.8], "en": [2.2, 3.4] },
+    "padrao": [0.9, 1.4]
+  },
+  "letras_por_texto_se_nao_houver_lista": 40,
+  "letras_por_lote": 4000,
+  "tokens_de_instrucoes_e_dicionario_por_lote": [1500, 4000],
+  "tokens_de_formato_por_texto": [8, 20],
+  "parte_revisada": [0.1, 0.3],
+  "folga_de_adaptacao": [1.05, 1.4],
+  "perfis": {
+    "claude": { "fator": 1.3, "nota": "Os modelos Claude atuais geram cerca de 30% mais tokens para o mesmo texto (documentação da Anthropic, Token counting)." },
+    "codex": { "fator": 1.0, "nota": "Sem o acréscimo de 30%. Menos certo: não há medição nossa nem número oficial usado aqui." }
+  }
+}
