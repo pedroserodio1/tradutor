@@ -13,6 +13,7 @@ description: Traduz e adapta jogos, ROMs, legendas, documentos, apps e sites par
 
 ## Fluxo
 
+0. **Checar o risco de ban antes de tudo**, seguindo `knowledge/risco-de-ban.md`. Sem essa checagem, não baixe nem altere o jogo.
 1. Detectar plataforma, engine e formato.
 2. Procurar em `knowledge/` e `adapters/` algo para o tipo. Se não houver, investigar.
 3. Extrair o texto da cópia.
