@@ -33,5 +33,4 @@ Exemplo (inventado):
 ## Termos
 
 - **Manter o original é uma opção válida** quando nada fica melhor. Marque o item como `manter`.
-- Quem traduz o jogo decide os termos dele. A escolha vai para o **dicionário local do projeto** (na pasta de trabalho), não para `glossaries/geral/`.
-- O dicionário geral só recebe sentidos que valem em qualquer obra, sem texto de jogo.
+- Quem traduz o jogo decide os termos dele. Anote as escolhas em um arquivo do projeto, na pasta de trabalho, e siga-as até o fim.

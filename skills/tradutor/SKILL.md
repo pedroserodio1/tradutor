@@ -5,33 +5,27 @@ description: Traduz e adapta jogos, ROMs, legendas, documentos, apps e sites par
 
 # Tradutor
 
-## Antes de começar
+Fale em linguagem simples: a pessoa pode não ser técnica. Os arquivos citados ficam em `${CLAUDE_PLUGIN_ROOT}`; leia cada um só quando chegar nele.
 
-- **Idioma de destino:** é escolha da pessoa. Se ela não disser, use o idioma em que ela conversa e avise qual foi. Nunca deixe um idioma fixo em scripts: receba-o como parâmetro.
-- **Linguagem simples:** a pessoa pode não ser técnica.
-- **Trabalhe sempre em uma cópia.** Nunca altere a instalação original sem a pessoa pedir.
+## Princípio número um: adaptar
+
+Não traduza no automático. Piada, trocadilho, gíria ou referência: mostre o original, por que o direto falha, recomende e deixe a pessoa decidir. Como fazer: `knowledge/adaptacao.md`.
 
 ## Fluxo
 
-0. **Checar o risco de ban antes de tudo**, seguindo `knowledge/risco-de-ban.md`. Sem essa checagem, não baixe nem altere o jogo.
-1. Detectar plataforma, engine e formato.
-2. Procurar em `knowledge/` e `adapters/` algo para o tipo. Se não houver, investigar.
-3. Extrair o texto da cópia.
-4. Traduzir com o dicionário em `glossaries/` e o contexto de cada fala.
-5. Validar variáveis, limite de espaço e acentos na fonte.
-6. Reinserir, gerar o patch e testar no jogo.
-7. Registrar o que funcionou e o que falhou.
+1. **Ban antes de tudo:** `knowledge/risco-de-ban.md`. Sem essa checagem, não baixe, copie nem altere o jogo.
+2. **Idioma de destino:** a pessoa escolhe. Se não disser, use o da conversa e avise.
+3. **Cópia:** trabalhe em uma pasta fora do plugin (ex.: `Traducoes\<jogo>\`, com `original` e `traduzido`). Nunca altere a instalação sem a pessoa pedir.
+4. **Identificar:** `python "${CLAUDE_PLUGIN_ROOT}/scripts/identificar.py" PASTA`. Compare com `knowledge/tipos-de-traducao.md` antes de investigar do zero. Para arquivo desconhecido: `scripts/investigar.py ARQUIVO --texto "frase do jogo"`.
+5. **Extrair** o texto da cópia e provar a ida e volta. Achar o menu não é achar a história.
+6. **Estimar** com a skill `estimar-traducao`, mostrar o tamanho do trabalho e perguntar até onde ir.
+7. **Adaptar**, com contexto de cada fala.
+8. **Validar:** variáveis, tags, limite de espaço, número de linhas, acentos na fonte. Releia o arquivo do disco.
+9. **Gerar o patch:** `scripts/patch.py --help`; o formato está em `knowledge/padrao-de-patch.md`. `--distribuir` faz o zip para mandar a alguém.
+10. **Registrar** na pasta de trabalho o que funcionou e o que falhou.
 
-## Investigar um caso novo
+## Regras
 
-1. Listar os arquivos e procurar textos conhecidos do jogo.
-2. Testar codificações, tabelas de caracteres e compressões comuns.
-3. Pesquisar ferramentas e documentação da comunidade.
-4. Alterar uma única frase e conferir se ela aparece no jogo.
-5. Sem caminho seguro, parar e explicar o bloqueio em linguagem simples.
-
-## Limites
-
-- Não incluir chaves nem quebrar proteção contra cópia. Não contornar anti-cheat.
-- Publicar só ferramenta e patches, nunca ROMs ou arquivos de jogos.
-- Receitas de um jogo específico ficam em `receitas-locais/`, que não vai para o Git. Só o aprendizado geral vai para `knowledge/`.
+- **Nunca abra o jogo** sem a pessoa autorizar naquele momento. Sem abrir, diga que a tradução não foi testada no jogo.
+- **Proteção de verdade** (cifra, DRM, chave no executável, anti-cheat): pare e explique em linguagem simples. Não contorne.
+- **Tradução, receita de jogo e arquivo de jogo nunca entram no repositório.** A tradução é de quem a fez, e a pessoa decide o que fazer com ela.
