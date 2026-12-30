@@ -1,0 +1,17 @@
+{
+  "sobre": "Lista única, usada por identificar.py, patch.py e instalar.ps1. Os padrões são comparados com o caminho em minúsculas e com barras normais. Use só o que Python e .NET entendem igual.",
+  "produtos": [
+    { "nome": "Easy Anti-Cheat", "padrao": "(^|/)(easyanticheat[^/]*|eac_launcher[^/]*|eaclauncher[^/]*|start_protected_game\\.exe|eossdk_anticheat[^/]*)(/|$)" },
+    { "nome": "BattlEye", "padrao": "(^|/)(battleye|beservice(_x64)?\\.exe|beclient(_x64)?\\.dll|belauncher\\.(exe|ini)|bedaisy\\.sys|[^/]+_be\\.exe)(/|$)" },
+    { "nome": "nProtect GameGuard", "padrao": "(^|/)(gameguard|nprotect|gamemon(64)?\\.des|npggnt[^/]*|npggsvc[^/]*|npsc\\.des|gameguard\\.des|ggauth[^/]*)(/|$)" },
+    { "nome": "XIGNCODE", "padrao": "(^|/)(xigncode[^/]*|xhunter[^/]*\\.sys|[^/]+\\.xem)(/|$)" },
+    { "nome": "PunkBuster", "padrao": "(^|/)(punkbuster|pbsvc[^/]*\\.exe|pbsv\\.dll|pbcl\\.dll|pnkbstr[^/]*)(/|$)" },
+    { "nome": "Riot Vanguard", "padrao": "(^|/)(riot vanguard|vgk\\.sys|vgc\\.exe)(/|$)" },
+    { "nome": "AntiCheatExpert (ACE)", "padrao": "(^|/)(anticheatexpert[^/]*|ace-base[^/]*\\.sys|sguard(64|svc64)?\\.exe)(/|$)" },
+    { "nome": "HackShield", "padrao": "(^|/)(hackshield|hshield|ehsvc\\.dll)(/|$)" },
+    { "nome": "EQU8", "padrao": "(^|/)(equ8[^/]*)(/|$)" },
+    { "nome": "mhyprot", "padrao": "(^|/)(mhyprot[^/]*)(/|$)" },
+    { "nome": "FACEIT", "padrao": "(^|/)(faceit[^/]*\\.(sys|exe))(/|$)" },
+    { "nome": "Denuvo Anti-Cheat ou outro anti-cheat", "padrao": "(^|/)[^/]*(anti[ _-]?cheat)[^/]*(/|$)" }
+  ]
+}

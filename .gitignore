@@ -18,3 +18,25 @@
 
 __pycache__/
 *.pyc
+
+# Tradução é de quem traduziu: nunca fica no repositório
+/traducoes/
+patch.json
+*.bps
+*.xdelta
+*.ips
+*.ups
+*.zip
+.tradutor-*/
+*.srt
+*.ass
+*.vtt
+*.po
+*.mo
+*.rpy
+*.rpyc
+*.pak
+*.wolf
+*.lmu
+*.ldb
+*.rvdata2
