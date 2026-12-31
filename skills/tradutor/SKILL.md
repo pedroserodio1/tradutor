@@ -19,10 +19,19 @@ Não traduza no automático. Piada, trocadilho, gíria ou referência: mostre o 
 4. **Identificar:** `python "${CLAUDE_PLUGIN_ROOT}/scripts/identificar.py" PASTA`. Compare com `knowledge/tipos-de-traducao.md` antes de investigar do zero. Para arquivo desconhecido: `scripts/investigar.py ARQUIVO --texto "frase do jogo"`.
 5. **Extrair** o texto da cópia e provar a ida e volta. Achar o menu não é achar a história.
 6. **Estimar** com a skill `estimar-traducao`, mostrar o tamanho do trabalho e perguntar até onde ir.
-7. **Adaptar**, com contexto de cada fala.
-8. **Validar:** variáveis, tags, limite de espaço, número de linhas, acentos na fonte. Releia o arquivo do disco.
+7. **Adaptar**, com contexto de cada fala. Em trabalho pequeno (menu ou um trecho), faça você mesmo, **sem agentes**. Em trabalho grande, veja abaixo.
+8. **Validar:** `scripts/validar_traducao.py --help` (variáveis, tags, limite, linhas, caracteres). Confira os acentos na fonte e releia o arquivo do disco.
 9. **Gerar o patch:** `scripts/patch.py --help`; o formato está em `knowledge/padrao-de-patch.md`. `--distribuir` faz o zip para mandar a alguém.
 10. **Registrar** na pasta de trabalho o que funcionou e o que falhou.
+
+## Trabalho grande
+
+1. `scripts/preparar_lotes.py preparar` junta repetidos, cria lotes e põe em cada um só os verbetes que aparecem (`--help`). Formatos e dicionário: `glossaries/README.md`. Os termos do jogo vão no `dicionario.json` da pasta de trabalho, escolhidos pela pessoa.
+2. Um agente `tradutor-de-lote` por lote: faz o comum e marca piadas e referências. Comece por um lote, mostre o resultado e o gasto antes dos outros.
+3. O agente `adaptador` propõe os marcados; você pergunta à pessoa e grava `traduzidos/decisoes.json`.
+4. `preparar_lotes.py juntar`, depois o validador e, no fim, o agente `revisor`.
+
+`progresso` mostra onde parou. Formato desconhecido e grande: agente `investigador`.
 
 ## Regras
 

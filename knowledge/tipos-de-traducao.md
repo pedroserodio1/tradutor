@@ -2,7 +2,7 @@
 
 Antes de investigar do zero, veja se o jogo se parece com um destes. Se não se parecer, investigue e, no fim, acrescente o tipo aqui, sem nome nem texto do jogo.
 
-**Honestidade:** tudo aqui foi provado só nos arquivos, **não com o jogo aberto**.
+**Honestidade:** o que há aqui foi provado só nos arquivos, **não com o jogo aberto**, com uma exceção: no tipo 4, o **menu** foi confirmado na tela em um jogo. A história alterada e os outros tipos continuam sem essa prova.
 
 ## Regras para todos
 
@@ -81,7 +81,7 @@ Antes de investigar do zero, veja se o jogo se parece com um destes. Se não se 
 
 **Patch:** `diferenca` no `_patch`.
 
-**Riscos:** prioridade suposta e não vista na tela; outro mod no mesmo arquivo conflita; um arquivo de texto inteiro copiado para o pacote leva texto original junto (o `criar` avisa).
+**Riscos:** prioridade confirmada na tela só em um jogo, no menu; outro mod no mesmo arquivo conflita; um arquivo de texto inteiro copiado para o pacote leva texto original junto (o `criar` avisa).
 
 ## 5. Menu aberto, história embaralhada
 

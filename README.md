@@ -2,7 +2,7 @@
 
 Plugin do Claude Code que traduz jogos **adaptando** o texto: piada continua engraçada, e você decide os casos difíceis. Não é jogar tudo no tradutor automático.
 
-**Versão 0.1.0, inicial.**
+**Versão 0.2.0.**
 
 ## Como funciona
 
@@ -39,16 +39,31 @@ Depois, abra uma conversa nova.
 > **Recomendação:** "Eu era banqueiro, mas o trabalho já não me rendia." *Render* serve para dinheiro e satisfação.
 > **Alternativa:** "Larguei o banco: não via mais juros nenhum naquilo."
 
+## Trabalhos grandes
+
+O Claude faz isto por você, mas os comandos também funcionam à mão. Os textos ficam numa pasta sua, fora do plugin.
+
+```
+python scripts/preparar_lotes.py preparar --textos falas.jsonl --pasta D:\Traducoes\MeuJogo\lotes --idioma pt-BR --cena cena
+python scripts/preparar_lotes.py progresso --pasta D:\Traducoes\MeuJogo\lotes
+python scripts/preparar_lotes.py juntar --pasta D:\Traducoes\MeuJogo\lotes --saida D:\Traducoes\MeuJogo\pronto.json
+python scripts/validar_traducao.py --original falas.jsonl --traducao D:\Traducoes\MeuJogo\pronto.json --idioma pt-BR
+```
+
+- Textos repetidos são traduzidos uma vez só; dá para parar e continuar depois.
+- O [dicionário de adaptação](glossaries/README.md) sugere opções para expressões. O seu `dicionario.json`, na pasta de trabalho, vence o geral.
+- Agentes: um traduz cada lote e marca as piadas, outro propõe a adaptação, outro revisa por amostra. Em trabalho pequeno eles não entram.
+
 ## O que já dá para fazer
 
-As receitas orientam o Claude, que escreve o extrator de cada jogo na hora. **Tudo foi provado só nos arquivos, nunca com o jogo aberto.**
+As receitas orientam o Claude, que escreve o extrator de cada jogo na hora. **Quase tudo foi provado só nos arquivos.** A exceção: o menu, em um jogo com pacote de correção, foi visto na tela e funcionou. A história alterada ainda não.
 
 | Tipo de jogo | Situação |
 | --- | --- |
 | Com suporte a idiomas (ex.: Ren'Py) | Menu e diálogos saem e voltam |
 | Binário com tamanhos (ex.: RPG Maker 2000/2003) | Menu e uma fala de teste saem e voltam |
 | Texto comprimido (ex.: jogos de DOS) | Menu e história saem e voltam; fonte pode não ter acentos |
-| Pacotes com correção por cima | Menu sai e volta |
+| Pacotes com correção por cima | Menu sai e volta, confirmado na tela em um jogo |
 | Menu aberto, história embaralhada | Falas de teste saem e voltam |
 
 ## Mandar a tradução para alguém
@@ -67,18 +82,25 @@ Peça "gera o zip para eu mandar". Quem recebe só precisa do próprio jogo: ext
 | Pasta | O que guarda |
 | --- | --- |
 | `skills/` | As instruções que o Claude segue |
-| `scripts/` | Identificar, investigar, estimar e o patch |
+| `scripts/` | Identificar, investigar, estimar, lotes, validar e o patch |
+| `agents/` | Ajudantes para trabalhos grandes |
+| `glossaries/` | Dicionário de adaptação geral |
 | `knowledge/` | Tipos de tradução, adaptação, ban e patch |
 | `tests/` | Testes (`python -m unittest discover -s tests`) |
 
 ## Limites conhecidos
 
 - Só testado no Windows.
-- Nenhum jogo traduzido foi testado aberto.
+- Com o jogo aberto, só foi confirmado o menu do tipo "pacote de correção por cima", em um jogo.
 - Jogos com cifra, DRM ou anti-cheat ficam de fora.
 - Imagens, vídeos e áudio com texto precisam de trabalho à parte.
 - A estimativa de tokens é aproximada.
+- Lotes e validador foram testados com textos inventados e nos arquivos; os agentes ainda não foram usados numa tradução inteira.
+- O dicionário geral é pequeno e só tem inglês para português do Brasil.
+- Textos iguais ganham a mesma tradução, mesmo ditos por personagens diferentes.
 
 ## Próximos passos
 
-Ainda não existem: dicionário de adaptação, preparação de lotes, validador automático e agentes especializados.
+- Testar com o jogo aberto a história e os outros tipos.
+- Usar os agentes num trabalho grande de verdade e ajustar.
+- Aumentar o dicionário.
