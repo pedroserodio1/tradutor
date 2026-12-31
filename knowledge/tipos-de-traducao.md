@@ -2,7 +2,7 @@
 
 Antes de investigar do zero, veja se o jogo se parece com um destes. Se não se parecer, investigue e, no fim, acrescente o tipo aqui, sem nome nem texto do jogo.
 
-**Honestidade:** o que há aqui foi provado só nos arquivos, **não com o jogo aberto**, com uma exceção: no tipo 4, o **menu** foi confirmado na tela em um jogo. A história alterada e os outros tipos continuam sem essa prova.
+**Honestidade:** o que há aqui foi provado só nos arquivos, **não com o jogo aberto**, com uma exceção: em um jogo que junta os tipos 4 e 5, o **menu** e as **primeiras falas da história** foram confirmados na tela, com acentos. Os outros tipos continuam sem essa prova.
 
 ## Regras para todos
 
@@ -81,7 +81,7 @@ Antes de investigar do zero, veja se o jogo se parece com um destes. Se não se 
 
 **Patch:** `diferenca` no `_patch`.
 
-**Riscos:** prioridade confirmada na tela só em um jogo, no menu; outro mod no mesmo arquivo conflita; um arquivo de texto inteiro copiado para o pacote leva texto original junto (o `criar` avisa).
+**Riscos:** prioridade confirmada na tela só em um jogo; outro mod no mesmo arquivo conflita; um arquivo de texto inteiro copiado para o pacote leva texto original junto (o `criar` avisa).
 
 ## 5. Menu aberto, história embaralhada
 
@@ -101,5 +101,7 @@ Costuma vir junto com o tipo 4.
 **Patch:** `diferenca`, na versão do arquivo que o jogo realmente usa.
 
 **Limite:** se for cifra de verdade, DRM ou chave escondida no executável, **pare e explique**. Antes de desembaralhar, conte à pessoa o que achou e peça o ok.
+
+**Vídeos:** a legenda da abertura pode estar em um arquivo próprio, fora da história e do menu. Procure-a à parte e avise a pessoa de que o vídeo continua no idioma original até lá.
 
 **Riscos:** saves antigos podem guardar posições antigas; não se sabe o limite de linhas na tela sem abrir o jogo.

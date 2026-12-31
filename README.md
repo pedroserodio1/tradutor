@@ -55,7 +55,7 @@ python scripts/validar_traducao.py --original falas.jsonl --traducao D:\Traducoe
 
 ## O que já dá para fazer
 
-As receitas orientam o Claude, que escreve o extrator de cada jogo na hora. **Quase tudo foi provado só nos arquivos.** A exceção: o menu, em um jogo com pacote de correção, foi visto na tela e funcionou. A história alterada ainda não.
+As receitas orientam o Claude, que escreve o extrator de cada jogo na hora. **Quase tudo foi provado só nos arquivos.** A exceção: em um jogo com pacote de correção e história embaralhada, o menu e o começo da história foram vistos na tela, com acentos, e funcionaram.
 
 | Tipo de jogo | Situação |
 | --- | --- |
@@ -63,7 +63,7 @@ As receitas orientam o Claude, que escreve o extrator de cada jogo na hora. **Qu
 | Binário com tamanhos (ex.: RPG Maker 2000/2003) | Menu e uma fala de teste saem e voltam |
 | Texto comprimido (ex.: jogos de DOS) | Menu e história saem e voltam; fonte pode não ter acentos |
 | Pacotes com correção por cima | Menu sai e volta, confirmado na tela em um jogo |
-| Menu aberto, história embaralhada | Falas de teste saem e voltam |
+| Menu aberto, história embaralhada | História sai e volta; o começo traduzido foi confirmado na tela em um jogo |
 
 ## Mandar a tradução para alguém
 
@@ -90,7 +90,7 @@ Peça "gera o zip para eu mandar". Quem recebe só precisa do próprio jogo: ext
 ## Limites conhecidos
 
 - Só testado no Windows.
-- Com o jogo aberto, só foi confirmado o menu do tipo "pacote de correção por cima", em um jogo.
+- Com o jogo aberto, só um jogo foi confirmado: o menu e as primeiras falas da história. Nenhum jogo foi traduzido inteiro.
 - Jogos com cifra, DRM ou anti-cheat ficam de fora.
 - Imagens, vídeos e áudio com texto precisam de trabalho à parte.
 - A estimativa de tokens é aproximada.
@@ -100,7 +100,7 @@ Peça "gera o zip para eu mandar". Quem recebe só precisa do próprio jogo: ext
 
 ## Próximos passos
 
-- Testar com o jogo aberto a história e os outros tipos.
+- Testar com o jogo aberto os outros tipos.
 - Usar os agentes num trabalho grande de verdade e ajustar.
 - Aumentar o dicionário.
 
