@@ -33,3 +33,7 @@ python scripts/preparar_lotes.py conferir-dicionario dicionario.json
 ```
 
 O dicionário sugere; quem decide continua sendo a pessoa.
+
+## Contribuir com verbetes
+
+Expressão comum do idioma, que apareceria em outros jogos, pode entrar no dicionário geral por PR. Termo de um jogo só, não. Veja [como contribuir](../knowledge/contribuir.md).

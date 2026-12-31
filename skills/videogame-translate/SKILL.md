@@ -23,7 +23,7 @@ Não traduza no automático. Piada, trocadilho, gíria ou referência: mostre o 
 8. **Validar:** `scripts/validar_traducao.py --help` (variáveis, tags, limite, linhas, caracteres). Confira os acentos na fonte e releia o arquivo do disco.
 9. **Gerar o patch:** `scripts/patch.py --help`; o formato está em `knowledge/padrao-de-patch.md`. `--distribuir` faz o zip para mandar a alguém.
 10. **Registrar** na pasta de trabalho o que funcionou e o que falhou.
-11. **Contribuir:** se as receitas e os scripts daqui não bastaram e outro método funcionou, sugira abrir um PR com ele, seguindo `knowledge/contribuir.md`. Nada sai sem o sim da pessoa.
+11. **Contribuir:** sugira um PR, seguindo `knowledge/contribuir.md`, se outro método funcionou onde as receitas e os scripts daqui não bastaram, ou se a pessoa aprovou adaptações de expressões comuns que faltam em `glossaries/geral/`. Nada sai sem o sim da pessoa.
 
 ## Trabalho grande
 

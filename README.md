@@ -2,7 +2,7 @@
 
 Plugin do Claude Code que traduz jogos **adaptando** o texto: piada continua engraçada, e você decide os casos difíceis. Não é jogar tudo no tradutor automático.
 
-**Versão 0.2.2.**
+**Versão 0.2.3.**
 
 > **Não venda traduções feitas com este plugin.** Também não cobre pelo acesso a elas nem lucre com elas de outro jeito. Elas são para circular de graça. Exceção: quem fez o jogo pode traduzir e vender o próprio jogo.
 
@@ -108,7 +108,12 @@ Peça "gera o zip para eu mandar". Quem recebe só precisa do próprio jogo: ext
 
 ## Contribuir
 
-Se a skill precisou de um método novo para extrair o texto, ela sugere abrir um PR para que o próximo jogo do mesmo tipo saia mais fácil. Nada é enviado sem o seu sim. Entra só o método, nunca texto, tradução ou arquivo de jogo. Veja [como contribuir](knowledge/contribuir.md).
+No fim do trabalho, a skill pode sugerir um PR com o que serve para todo mundo:
+
+- **Método novo** de extração, para que o próximo jogo do mesmo tipo saia mais fácil.
+- **Verbetes novos** para o [dicionário de adaptação](glossaries/README.md): expressões comuns do idioma, em qualquer par de idiomas.
+
+Nada é enviado sem o seu sim, e nunca entra texto, tradução ou arquivo de jogo. Veja [como contribuir](knowledge/contribuir.md).
 
 ## Licença e uso das traduções
 
