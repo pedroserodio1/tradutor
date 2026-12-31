@@ -103,3 +103,7 @@ Peça "gera o zip para eu mandar". Quem recebe só precisa do próprio jogo: ext
 - Testar com o jogo aberto a história e os outros tipos.
 - Usar os agentes num trabalho grande de verdade e ajustar.
 - Aumentar o dicionário.
+
+## Licença
+
+[MIT](LICENSE): pode usar, mudar e repassar, mantendo o crédito. Vale para o plugin, não para os jogos nem para as traduções feitas com ele.
