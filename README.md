@@ -106,4 +106,4 @@ Peça "gera o zip para eu mandar". Quem recebe só precisa do próprio jogo: ext
 
 ## Licença
 
-[MIT](LICENSE): pode usar, mudar e repassar, mantendo o crédito. Vale para o plugin, não para os jogos nem para as traduções feitas com ele.
+Copyright (C) 2026 pedroserodio1. [GPL v3](LICENSE): pode usar, mudar e repassar, mas quem distribuir uma versão, modificada ou não, precisa manter a mesma licença e o código aberto. Vale para o plugin, não para os jogos nem para os textos traduzidos com ele.
