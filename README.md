@@ -1,4 +1,4 @@
-# Tradutor
+# videogame-translate
 
 Plugin do Claude Code que traduz jogos **adaptando** o texto: piada continua engraçada, e você decide os casos difíceis. Não é jogar tudo no tradutor automático.
 
@@ -19,11 +19,11 @@ Precisa de: [Claude Code](https://claude.com/claude-code), Python 3 e Windows.
 No Claude Code, digite um comando de cada vez:
 
 ```
-/plugin marketplace add pedroserodio1/tradutor
-/plugin install tradutor@tradutor
+/plugin marketplace add pedroserodio1/videogame-translate
+/plugin install videogame-translate@videogame-translate
 ```
 
-Depois, abra uma conversa nova. Se você recebeu o plugin em zip, extraia (por exemplo em `C:\Tradutor`) e use essa pasta no primeiro comando, no lugar de `pedroserodio1/tradutor`.
+Depois, abra uma conversa nova. Se você recebeu o plugin em zip, extraia (por exemplo em `C:\videogame-translate`) e use essa pasta no primeiro comando, no lugar de `pedroserodio1/videogame-translate`.
 
 ## Usar
 
@@ -74,7 +74,7 @@ Peça "gera o zip para eu mandar". Quem recebe só precisa do próprio jogo: ext
 - A checagem de ban vem primeiro, e "nenhum sinal de risco" não é garantia.
 - Trabalhe numa cópia.
 - Tradução e arquivos de jogo nunca entram neste repositório.
-- Para passar o plugin adiante, gere o zip com `git archive --format=zip -o ..\tradutor.zip HEAD`. Não compacte a pasta inteira: ela pode ter cópias de jogos.
+- Para passar o plugin adiante, gere o zip com `git archive --format=zip -o ..\videogame-translate.zip HEAD`. Não compacte a pasta inteira: ela pode ter cópias de jogos.
 
 ## Pastas
 

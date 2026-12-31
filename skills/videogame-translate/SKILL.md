@@ -1,9 +1,9 @@
 ---
-name: tradutor
+name: videogame-translate
 description: Traduz e adapta jogos, ROMs, legendas, documentos, apps e sites para qualquer idioma. Use quando a pessoa apontar um jogo ou arquivo e pedir para traduzir, extrair textos ou criar um patch de tradução.
 ---
 
-# Tradutor
+# videogame-translate
 
 Fale em linguagem simples: a pessoa pode não ser técnica. Os arquivos citados ficam em `${CLAUDE_PLUGIN_ROOT}`; leia cada um só quando chegar nele.
 

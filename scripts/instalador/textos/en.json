@@ -76,7 +76,7 @@
     "{titulo}",
     "",
     "This package has only the translation. You need your own copy of the game.",
-    "To apply it, use the Tradutor skill (scripts/patch.py aplicar)."
+    "To apply it, use the videogame-translate skill (scripts/patch.py aplicar)."
   ],
   "leia_me_nao_testado": "- This translation has NOT been tested inside the game yet.",
   "leia_me_pagina": "- Made for Windows with code page {pagina}. On others, accented letters may look wrong.",

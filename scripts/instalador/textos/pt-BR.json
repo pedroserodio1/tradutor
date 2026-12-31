@@ -76,7 +76,7 @@
     "{titulo}",
     "",
     "Este pacote leva só a tradução. Você precisa ter o seu próprio jogo.",
-    "Para aplicar, use a skill Tradutor (scripts/patch.py aplicar)."
+    "Para aplicar, use a skill videogame-translate (scripts/patch.py aplicar)."
   ],
   "leia_me_nao_testado": "- Esta tradução ainda NÃO foi testada dentro do jogo.",
   "leia_me_pagina": "- Feita para um Windows com a página de código {pagina}. Em outros, os acentos podem sair errados.",

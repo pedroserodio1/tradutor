@@ -1,9 +1,9 @@
 {
-  "name": "tradutor",
+  "name": "videogame-translate",
   "owner": { "name": "pedroserodio1" },
   "plugins": [
     {
-      "name": "tradutor",
+      "name": "videogame-translate",
       "source": "./",
       "description": "Traduz e adapta jogos, legendas e outros conteúdos, investigando formatos desconhecidos."
     }
