@@ -2,9 +2,9 @@
 
 Plugin do Claude Code que traduz jogos **adaptando** o texto: piada continua engraçada, e você decide os casos difíceis. Não é jogar tudo no tradutor automático.
 
-**Versão 0.2.1.**
+**Versão 0.2.2.**
 
-> **Não venda traduções feitas com este plugin.** Também não cobre pelo acesso a elas nem lucre com elas de outro jeito. Elas são para circular de graça.
+> **Não venda traduções feitas com este plugin.** Também não cobre pelo acesso a elas nem lucre com elas de outro jeito. Elas são para circular de graça. Exceção: quem fez o jogo pode traduzir e vender o próprio jogo.
 
 ## Como funciona
 
@@ -86,7 +86,7 @@ Peça "gera o zip para eu mandar". Quem recebe só precisa do próprio jogo: ext
 | `scripts/` | Identificar, investigar, estimar, lotes, validar e o patch |
 | `agents/` | Ajudantes para trabalhos grandes |
 | `glossaries/` | Dicionário de adaptação geral |
-| `knowledge/` | Tipos de tradução, adaptação, ban e patch |
+| `knowledge/` | Tipos de tradução, adaptação, ban, patch e como contribuir |
 | `tests/` | Testes (`python -m unittest discover -s tests`) |
 
 ## Limites conhecidos
@@ -106,8 +106,12 @@ Peça "gera o zip para eu mandar". Quem recebe só precisa do próprio jogo: ext
 - Usar os agentes num trabalho grande de verdade e ajustar.
 - Aumentar o dicionário.
 
+## Contribuir
+
+Se a skill precisou de um método novo para extrair o texto, ela sugere abrir um PR para que o próximo jogo do mesmo tipo saia mais fácil. Nada é enviado sem o seu sim. Entra só o método, nunca texto, tradução ou arquivo de jogo. Veja [como contribuir](knowledge/contribuir.md).
+
 ## Licença e uso das traduções
 
-**Traduções:** a regra do projeto é não vender, não cobrar pelo acesso e não lucrar com elas. É uma regra de uso à parte: não faz parte da GPL nem muda o que ela permite com o código.
+**Traduções:** a regra do projeto é não vender, não cobrar pelo acesso e não lucrar com elas. A exceção é quem traduz o próprio jogo, ou tem autorização de quem detém os direitos: esse pode vender normalmente. É uma regra de uso à parte: não faz parte da GPL nem muda o que ela permite com o código.
 
 **Código:** Copyright (C) 2026 pedroserodio1. [GPL v3](LICENSE): pode usar, mudar e repassar, mas quem distribuir uma versão, modificada ou não, precisa manter a mesma licença e o código aberto. Vale para o plugin, não para os jogos nem para os textos traduzidos com ele.
