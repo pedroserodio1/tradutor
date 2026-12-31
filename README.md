@@ -16,15 +16,14 @@ Plugin do Claude Code que traduz jogos **adaptando** o texto: piada continua eng
 
 Precisa de: [Claude Code](https://claude.com/claude-code), Python 3 e Windows.
 
-1. Extraia a pasta do plugin, por exemplo em `C:\Tradutor`.
-2. No Claude Code, digite:
+No Claude Code, digite um comando de cada vez:
 
 ```
-/plugin marketplace add C:\Tradutor
+/plugin marketplace add pedroserodio1/tradutor
 /plugin install tradutor@tradutor
 ```
 
-Depois, abra uma conversa nova.
+Depois, abra uma conversa nova. Se você recebeu o plugin em zip, extraia (por exemplo em `C:\Tradutor`) e use essa pasta no primeiro comando, no lugar de `pedroserodio1/tradutor`.
 
 ## Usar
 
