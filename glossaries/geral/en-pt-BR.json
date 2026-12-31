@@ -1,0 +1,61 @@
+{
+ "origem": "en",
+ "idioma": "pt-BR",
+ "verbetes": [
+  {
+   "expressao": "break a leg",
+   "sentido": "Desejar sorte antes de uma apresentação ou desafio.",
+   "contexto": "Fala de incentivo, muito ligada a teatro e palco. Às vezes vira piada com perna quebrada.",
+   "opcoes": [
+    {"texto": "Arrasa!", "quando": "Entre amigos, conversa de hoje."},
+    {"texto": "Merda!", "quando": "Gente de teatro, em que o palavrão é o voto de sorte."},
+    {"texto": "Boa sorte!", "quando": "Personagem formal ou pouco espaço na tela."}
+   ],
+   "manter_original": "Só se o inglês for o assunto da cena. Se depois alguém quebra a perna, recrie a piada."
+  },
+  {
+   "expressao": "piece of cake",
+   "sentido": "Algo muito fácil.",
+   "contexto": "Fala informal, muitas vezes de quem quer se gabar. Pode brincar com bolo de verdade.",
+   "opcoes": [
+    {"texto": "Moleza!", "quando": "Caso geral; é curto."},
+    {"texto": "Mamão com açúcar.", "quando": "Há comida na cena ou a resposta brinca com doce."},
+    {"texto": "Tirei de letra.", "quando": "Comentário depois de já ter feito."}
+   ],
+   "manter_original": "Quando há um bolo de verdade e a frase é literal: traduza como bolo."
+  },
+  {
+   "expressao": "it's not rocket science",
+   "formas": ["it isn't rocket science", "not exactly rocket science"],
+   "sentido": "Não é difícil de entender ou fazer.",
+   "contexto": "Ironia ou impaciência. Em ficção científica pode ser literal.",
+   "opcoes": [
+    {"texto": "Não é nenhum bicho de sete cabeças.", "quando": "Para tranquilizar alguém."},
+    {"texto": "Não precisa ser um gênio.", "quando": "Para provocar, com impaciência."}
+   ],
+   "manter_original": "Quando se fala mesmo de foguetes: use 'ciência de foguetes' e preserve a ironia."
+  },
+  {
+   "expressao": "raining cats and dogs",
+   "sentido": "Chovendo muito forte.",
+   "contexto": "Expressão antiga e um pouco brincalhona. Imagens do jogo podem mostrar bichos.",
+   "opcoes": [
+    {"texto": "Tá caindo o mundo.", "quando": "Fala informal."},
+    {"texto": "Chovendo canivete.", "quando": "Para manter o tom de ditado."}
+   ],
+   "manter_original": "Se aparecem gatos e cachorros caindo ou a piada continua neles: recrie com os bichos."
+  },
+  {
+   "expressao": "gg",
+   "formas": ["good game"],
+   "sentido": "Cumprimento ao fim de uma partida; com ironia, 'já era'.",
+   "contexto": "Gíria de jogo, comum em chat e telas de fim.",
+   "opcoes": [
+    {"texto": "GG", "quando": "Chat entre jogadores."},
+    {"texto": "Bom jogo!", "quando": "Personagem que não fala como jogador."},
+    {"texto": "Já era.", "quando": "Uso irônico, quando algo deu errado."}
+   ],
+   "manter_original": "Quase sempre em fala de jogador: a sigla é usada assim no Brasil."
+  }
+ ]
+}
