@@ -3,8 +3,10 @@
 from __future__ import annotations
 
 import argparse
+import json
 import re
 import sys
+from pathlib import Path
 
 SAIDA_OK = 0
 SAIDA_PROBLEMAS = 1
@@ -66,3 +68,15 @@ def tamanho_legivel(n: float) -> str:
             return f"{texto} {unidade}"
         n /= 1024
     return str(n)
+
+
+def ler_dados(caminho):
+    """Lê JSON (lista ou objeto) ou JSONL (uma linha por item)."""
+    bruto = Path(caminho).read_text(encoding="utf-8-sig")
+    try:
+        dados = json.loads(bruto)
+    except ValueError:
+        dados = [json.loads(x) for x in bruto.split("\n") if x.strip()]
+    if not isinstance(dados, (list, dict)):
+        raise ValueError(f"{caminho}: esperava JSON (lista ou objeto) ou JSONL")
+    return dados
