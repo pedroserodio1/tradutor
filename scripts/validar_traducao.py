@@ -21,10 +21,14 @@ from _comum import SAIDA_OK, SAIDA_PROBLEMAS, SAIDA_USO, Argumentos, erro, ler_d
 PADROES = {
     "escapes": r"\[\[|\{\{|%%",              # [[, {{ e %% valem como um sinal só
     "colchetes": r"\[[^\[\]\n]*\]",
-    "chaves": r"\{[^{}\n]*\}",
+    "chaves": r"\{(?!#)[^{}\n]*\}",       # {#...} é marca de contexto do Ren'Py: não se repete
     "porcento": r"%(?:\([^)\n]*\))?[-+#0]*\d*(?:\.\d+)?[sdifxXc]",
     "barra-n": r"\\[ntr]",                   # \n escrito com dois caracteres
 }
+
+
+def sem_contexto(texto: str) -> str:
+    return re.sub(r"\{#[^{}]*\}", "", texto)
 
 
 def marcas(texto: str, padrao: re.Pattern) -> Counter:
@@ -111,7 +115,7 @@ def validar(originais: dict, traducoes: dict, *, padrao, limites=None, campo_lim
             destino = erros if quebra_erro else avisos
             destino.append(("linhas diferentes", i, f"{o.count(chr(10)) + 1} -> {t.count(chr(10)) + 1}"))
         fica = i in manter or bool(reg.get(campo_manter) or traducoes[i].get(campo_manter))
-        if o == t and not fica and any(c.isalpha() for c in padrao.sub("", o)):
+        if sem_contexto(o) == sem_contexto(t) and not fica and any(c.isalpha() for c in padrao.sub("", sem_contexto(o))):
             avisos.append(("igual ao original", i, ""))
         if len(t) > len(o) * fator and len(t) - len(o) >= 10:
             avisos.append(("muito mais longo", i, f"{len(o)} -> {len(t)} letras"))

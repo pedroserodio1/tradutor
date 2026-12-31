@@ -34,6 +34,10 @@ class Validar(unittest.TestCase):
                                    {"a": "Oi [name], {b}%d{/b} gansos\\n", "b": "100% certo"})
         self.assertEqual((codigo, "Erros: 0" in texto, "Avisos: 0" in texto), (0, True, True), texto)
 
+    def test_marca_de_contexto_nao_se_repete(self):
+        codigo, texto = self.rodar({"a": "May{#month}"}, {"a": "Maio"})
+        self.assertEqual(codigo, 0, texto)
+
     def test_erros(self):
         for o, t, tipo in (("Oi [x]", "Oi [y]", "variáveis"), ("%s e %s", "%s", "variáveis"),
                            ("a\\nb", "a b", "variáveis"), ("{i}a{/i}", "{i}a", "variáveis"), ("Oi", "  ", "vazio")):
