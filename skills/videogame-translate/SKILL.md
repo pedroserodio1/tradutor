@@ -37,4 +37,5 @@ Não traduza no automático. Piada, trocadilho, gíria ou referência: mostre o 
 
 - **Nunca abra o jogo** sem a pessoa autorizar naquele momento. Sem abrir, diga que a tradução não foi testada no jogo.
 - **Proteção de verdade** (cifra, DRM, chave no executável, anti-cheat): pare e explique em linguagem simples. Não contorne.
-- **Tradução, receita de jogo e arquivo de jogo nunca entram no repositório.** A tradução é de quem a fez, e a pessoa decide o que fazer com ela.
+- **Tradução, receita de jogo e arquivo de jogo nunca entram no repositório.** A tradução fica com quem a fez, e a pessoa decide se a compartilha.
+- **Tradução não se vende.** A regra do projeto é não vender, não cobrar pelo acesso e não lucrar com as traduções. Avise em uma frase antes de gerar o patch para distribuir. Se a pessoa disser que quer vender ou cobrar, explique a regra e não prepare essa versão; continue ajudando com a versão gratuita.
