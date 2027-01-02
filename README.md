@@ -40,6 +40,8 @@ Depois, abra uma conversa nova. Se você recebeu o plugin em zip, extraia (por e
 > **Recomendação:** "Eu era banqueiro, mas o trabalho já não me rendia." *Render* serve para dinheiro e satisfação.
 > **Alternativa:** "Larguei o banco: não via mais juros nenhum naquilo."
 
+**Usou? [Conte como foi](https://github.com/pedroserodio1/videogame-translate/issues/new).** Diga o jogo, o que deu certo e onde travou. Vale até se não funcionou. Só não cole textos nem arquivos do jogo.
+
 ## Trabalhos grandes
 
 O Claude faz isto por você, mas os comandos também funcionam à mão. Os textos ficam numa pasta sua, fora do plugin.
